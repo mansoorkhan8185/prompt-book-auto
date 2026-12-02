@@ -2,7 +2,7 @@ name: Generate prompts
 
 on:
   schedule:
-    - cron: "0 9,14,19 * * *"   # 3 times a day (UTC)
+    - cron: '15 */2 * * *'   # every 2 hours (UTC)
   workflow_dispatch:             # lets you run it by hand from the Actions tab
     inputs:
       category:
