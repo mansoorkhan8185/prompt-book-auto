@@ -38,6 +38,8 @@ jobs:
           GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
           CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
           CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
+          IMAGE_PROVIDER: "cloudflare"
+          IMAGE_ATTEMPTS: "1"
           CATEGORY: ${{ github.event.inputs.category }}
           COUNT: ${{ github.event.inputs.count }}
       - name: Save images to the repo
